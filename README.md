@@ -15,6 +15,7 @@ A MOD-8 Synchronous Counter designed and simulated using digital logic gates and
 
 -Simulated and tested in a digital circuit simulator
 
+
 # Components Used
 
 -Flip-Flops
@@ -26,8 +27,11 @@ A MOD-8 Synchronous Counter designed and simulated using digital logic gates and
 -NOT Gate
 
 -Clock Input
+
 -Reset Switch
+
 -LED Indicator
+
 
 # Technologies Used
 -Digital Electronics
@@ -39,6 +43,7 @@ A MOD-8 Synchronous Counter designed and simulated using digital logic gates and
 -Logic Gate Implementation
 
 -Circuit Simulation
+
 
 # Picture/Screenshot
 <img width="972" height="609" alt="Screenshot 2025-12-02 110929" src="https://github.com/user-attachments/assets/b75799d8-c0f2-4998-b050-6116ccf3bca2" />
